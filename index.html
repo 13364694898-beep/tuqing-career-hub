@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="图情专业学生实习、求职与面试服务平台" />
+    <title>图情职航 · 图书情报专业求职平台</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="#top" aria-label="图情职航首页">
+          <span class="brand-mark">职</span>
+          <span><strong>图情职航</strong><small>Library &amp; Information Career Hub</small></span>
+        </a>
+        <nav class="main-nav" aria-label="主导航">
+          <a class="active" href="#jobs">找实习</a>
+          <a href="#interview">面试准备</a>
+          <a href="#resume">简历工具</a>
+          <a href="#roadmap">成长路线</a>
+        </nav>
+        <a class="nav-cta" href="#resume">开始优化简历 <span>→</span></a>
+        <button class="menu-toggle" aria-label="打开菜单">☰</button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow"><span></span> 为图情学生准备的第一站</p>
+            <h1>把专业能力，<br /><em>变成职业机会。</em></h1>
+            <p class="hero-text">实习岗位、面试经验、简历建议和成长路线，集中在一个真正懂图情专业的平台。</p>
+            <form class="search-box" id="globalSearch">
+              <span class="search-icon">⌕</span>
+              <input id="searchInput" type="search" placeholder="搜索岗位、技能或面试问题" autocomplete="off" />
+              <button type="submit">开始搜索</button>
+            </form>
+            <div class="popular-searches"><span>热门搜索</span><button type="button" data-search="数字资源">数字资源</button><button type="button" data-search="信息分析">信息分析</button><button type="button" data-search="实习">实习</button></div>
+          </div>
+          <div class="hero-art" aria-label="平台数据概览">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <div class="hero-card main-stat"><span class="card-label">本周新增机会</span><strong>28<span> 个</span></strong><small>覆盖图书馆、档案馆与数字内容行业</small><div class="mini-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+            <div class="hero-card floating-card"><span class="tiny-icon">↗</span><div><strong>+36%</strong><small>简历通过率提升</small></div></div>
+            <div class="hero-card floating-card bottom-card"><span class="tiny-icon purple">★</span><div><strong>1,260+</strong><small>同专业同学正在使用</small></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="trust-strip"><div class="container trust-inner"><span>适合这些方向的同学</span><div><b>图书馆</b><b>档案馆</b><b>数字人文</b><b>知识管理</b><b>信息分析</b><b>出版传媒</b></div></div></section>
+
+      <section class="section" id="jobs">
+        <div class="container">
+          <div class="section-heading"><div><p class="eyebrow">OPPORTUNITIES</p><h2>找到适合你的实习机会</h2><p>从专业方向出发筛选，不再在无关岗位里浪费时间。</p></div><a class="text-link" href="#jobs">查看全部岗位 <span>→</span></a></div>
+          <div class="filter-row" role="tablist" aria-label="岗位筛选"><button class="filter active" data-filter="all">全部岗位</button><button class="filter" data-filter="library">图书馆</button><button class="filter" data-filter="digital">数字资源</button><button class="filter" data-filter="analysis">信息分析</button><button class="filter" data-filter="content">出版传媒</button></div>
+          <div class="job-grid" id="jobList"></div>
+          <p class="empty-state" id="emptyJobs" hidden>暂时没有匹配的岗位，试试其他关键词。</p>
+        </div>
+      </section>
+
+      <section class="section soft-section" id="interview">
+        <div class="container">
+          <div class="section-heading"><div><p class="eyebrow">INTERVIEW LAB</p><h2>面试前，先把高频问题练熟</h2><p>按岗位方向准备回答框架，把“我学过”说成“我能做”。</p></div><a class="text-link" href="#interview">进入面试题库 <span>→</span></a></div>
+          <div class="interview-grid" id="interviewList"></div>
+        </div>
+      </section>
+
+      <section class="section" id="resume">
+        <div class="container resume-grid">
+          <div class="resume-copy"><p class="eyebrow">RESUME CHECK</p><h2>让简历先通过第一轮筛选</h2><p>把课程、项目和实践经历翻译成招聘者看得懂的专业表达。输入目标岗位，获得一份即时检查清单。</p><ul class="check-list"><li><span>✓</span> 专业关键词匹配</li><li><span>✓</span> 经历表述优化</li><li><span>✓</span> 岗位方向建议</li></ul></div>
+          <form class="resume-tool" id="resumeForm"><div class="tool-top"><span class="tool-icon">✦</span><div><strong>简历快速检查</strong><small>30 秒得到修改方向</small></div><span class="tool-status">免费</span></div><label for="targetRole">目标岗位</label><select id="targetRole"><option value="library">图书馆 / 参考咨询</option><option value="digital">数字资源 / 数据运营</option><option value="analysis">信息分析 / 知识管理</option><option value="content">出版 / 内容编辑</option></select><label for="resumeText">粘贴一段你的经历</label><textarea id="resumeText" rows="5" placeholder="例如：参与学校图书馆数据库资源整理，负责……"></textarea><button class="primary-btn" type="submit">生成检查建议 <span>→</span></button><div class="resume-result" id="resumeResult" hidden></div></form>
+        </div>
+      </section>
+
+      <section class="section roadmap-section" id="roadmap"><div class="container"><div class="section-heading centered"><div><p class="eyebrow">YOUR ROADMAP</p><h2>从第一次实习到职业选择</h2><p>按阶段积累作品和证据，走出属于你的图情职业路线。</p></div></div><div class="roadmap"><div class="road-step"><span>01</span><div><h3>认识方向</h3><p>了解图书馆、数字资源、知识管理等岗位差异。</p></div></div><div class="road-line"></div><div class="road-step"><span>02</span><div><h3>积累作品</h3><p>把课程作业、数据库检索和信息分析变成可展示成果。</p></div></div><div class="road-line"></div><div class="road-step"><span>03</span><div><h3>拿到机会</h3><p>针对目标岗位修改简历，练习面试并持续复盘。</p></div></div></div></div></section>
+    </main>
+
+    <footer class="site-footer"><div class="container footer-inner"><div class="brand footer-brand"><span class="brand-mark">职</span><span><strong>图情职航</strong><small>让专业，被看见。</small></span></div><div class="footer-links"><a href="#jobs">找实习</a><a href="#interview">面试准备</a><a href="#resume">简历工具</a><a href="#roadmap">成长路线</a></div><p>© 2026 图情职航 · 为图书情报专业学生而做</p></div></footer>
+    <script src="app.js"></script>
+  </body>
+</html>
